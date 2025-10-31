@@ -1,0 +1,160 @@
+@font-face {
+    font-family: "Anonymous Pro";
+    src: url(fonts/AnonymousPro-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+  font-family: "Anonymous Pro";
+  src: url(fonts/AnonymousPro-Regular.ttf);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+body {
+  background: #F1F1F1;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.content{
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px;
+}
+.content1 {
+  margin-left: 600px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.header {
+  background: #FFFFFF;
+  padding: 40px 0;
+  position: sticky;
+  top: 0;
+  left: 0;
+
+  z-index: 999;
+  width: 100%;
+  border-bottom: 1px #A1A6B4 solid;
+}
+
+.header__container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+a {
+     color: #000000;
+  font-family: 'Anonymous Pro', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 100%;
+  margin: 0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav {
+  list-style: none;
+  width: 350px;
+  display: flex;
+  flex-direction: row;
+  column-gap: 30px;
+  align-items: center;
+
+}
+
+.nav__link {
+  color: #000000;
+  font-family: 'Anonymous Pro', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 100%;
+  margin: 0;
+  text-decoration: none;
+  font-weight: 600;
+}
+.nav__link:hover {
+  color: pink;
+}
+.main {
+  padding: 40px 0;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container__link {
+  font-family: 'Anonymous Pro', sans-serif;
+  font-size: 48px;
+  margin-top: 0;
+}
+
+h1 {
+    font-family: "Anonymous Pro", sans-serif;
+    font-size: 56px;
+}
+h2 {
+    font-family: "Anonymous Pro", sans-serif;
+    font-size: 45px
+}
+h3 {
+    font-family: "Anonymous Pro", sans-serif;
+    font-size: 30px;
+}
+li {
+    font-family: "Anonymous Pro", sans-serif;
+    font-size: 30px;
+}
+
+table {
+  width: 650px;
+  border-top: 7px solid rgb(43, 129, 17);
+  border-collapse: collapse;
+  text-align: center;
+  margin-bottom: 20px;
+  border: 1px solid #dddddd;
+  font-family: "Anonymous Pro", sans-serif;
+}
+
+td {
+  text-align: left;
+	padding: 10px;
+	border: 3px solid rgb(85, 19, 14);
+}
+ th {
+  text-align: center;
+  padding: 10px;
+	border: 3px solid rgb(85, 19, 14);
+ }
+caption {
+  font-family: "Anonymous Pro", sans-serif;
+    font-size: 30px;
+}
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+.d {
+  list-style-type: disc;
+  padding-left: 20px;
+}
